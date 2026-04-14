@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Recommender</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎬 Movie Recommender</h1>
+
+    <div class="search-box">
+        <input type="text" id="searchBox" placeholder="Search for a movie...">
+        <button onclick="searchMovie()">Search</button>
+    </div>
+
+    <div id="loader" class="loader hidden"></div>
+
+    <h2>Search Results</h2>
+    <div id="results" class="grid"></div>
+
+    <h2>Your Likes</h2>
+    <div id="liked" class="grid"></div>
+
+    <h2>Recommended For You</h2>
+    <div id="recommended" class="grid"></div>
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
